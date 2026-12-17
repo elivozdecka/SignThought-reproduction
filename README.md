@@ -10,6 +10,10 @@ The original SignThought implementation is available at:
 
 [https://github.com/fletcherjiang/SignThought](https://github.com/fletcherjiang/SignThought)
 
+The reproduction is based on the following version of the original repository:
+
+- **Commit:** `f9ce7d175308e8c736df53dd29493503239738ea`
+
 ## Repository contents
 
 - `configs/`: configuration files for the full-resource baseline and 27 low-resource experiments.
