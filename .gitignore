@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+data/
+.cache/
+huggingface-cache/
+logs/
+wandb/
+*.ckpt
+*.pt
+*.pth
+experiment_results/phoenix14t_reproduction_500/
+experiment_results/low_resource_runs/
